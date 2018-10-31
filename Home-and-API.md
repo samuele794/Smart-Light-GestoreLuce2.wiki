@@ -4,13 +4,13 @@
 
 * **CAMBIO STATUS**
   * **URL**: N/A
-  * **Return**: Status attuale lampadina, formato `JSON`
+  * **OUTPUT**: Status attuale lampadina, formato `JSON`
   * **Codici Errore**: 
     * 200: Success
     * 506: Impossibile creare la connessione
 * **OTTENIMENTO STATUS**
   * **URL**: N/A
-  * **Return**: Status attuale lampadina, formato `JSON`
+  * **OUTPUT**: Status attuale lampadina, formato `JSON`
   * **Codici Errore**:
     * 200: Success
     * 506: Impossibile creare la connessione
@@ -18,6 +18,6 @@
 
 ## FORMATO JSON
 * **CAMBIO STATUS**:
-      {
-          "StatusLampadina": "0"
-      }
+      `{ "StatusLampadina": "0" }`
+* **MESSAGGIO STATUS**:
+      `{ "Error": "0" }`
