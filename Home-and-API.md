@@ -2,8 +2,8 @@
 
 * **CAMBIO STATUS**
   * **URL**: N/A
-  * **INPUT**: Metodo: `POST`
-               Body: `JSON`, **CAMBIO STATUS**
+  * **INPUT**: - Metodo: `POST`  
+               - Body: `JSON`, **CAMBIO STATUS**
                
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
   * **Codici Errore**: 
