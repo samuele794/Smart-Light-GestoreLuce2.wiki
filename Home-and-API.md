@@ -2,7 +2,9 @@
 
 * **CAMBIO STATUS**
   * **URL**: N/A
-  * **INPUT**: Azione di accensione/spegnimento, formato `JSON`.
+  * **INPUT**: Metodo: `POST`
+               Body: `JSON`, **CAMBIO STATUS**
+               
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
   * **Codici Errore**: 
     * 200: Success
