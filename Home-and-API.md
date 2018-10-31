@@ -7,9 +7,10 @@
   * **Return**: Status attuale lampadina, formato `JSON`
   * **Codici Errore**: 
     * 200: Success
-    
+    * 506: Impossibile creare la connessione
 * **OTTENIMENTO STATUS**
   * **URL**: N/A
   * **Return**: Status attuale lampadina, formato `JSON`
   * **Codici Errore**:
     * 200: Success
+    * 506: Impossibile creare la connessione
