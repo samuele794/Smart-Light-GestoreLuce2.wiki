@@ -2,7 +2,7 @@
 
 * **CAMBIO STATUS**
   * **URL**: N/A
-  * **INPUT**: Azione di accensione/spegnimento. `0` spegnimento, `1` accensione.
+  * **INPUT**: Azione di accensione/spegnimento, formato `JSON`.
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
   * **Codici Errore**: 
     * 200: Success
@@ -17,6 +17,7 @@
 
 ## FORMATO JSON
 * **CAMBIO STATUS**:
+      Json sia per la richiesta sia d'output.
       `{ "StatusLampadina": "0" }`
 * **MESSAGGIO ERRORE**:
       `{ "Error": "Errore parlante" }`
