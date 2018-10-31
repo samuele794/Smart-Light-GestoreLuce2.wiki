@@ -18,4 +18,4 @@
 * **CAMBIO STATUS**:
       `{ "StatusLampadina": "0" }`
 * **MESSAGGIO ERRORE**:
-      `{ "Error": "0" }`
+      `{ "Error": "Errore parlante" }`
