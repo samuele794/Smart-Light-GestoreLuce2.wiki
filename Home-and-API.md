@@ -2,6 +2,7 @@
 
 * **CAMBIO STATUS**
   * **URL**: N/A
+  * **INPUT**: Azione di accensione/spegnimento. `0` spegnimento, `1` accensione.
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
   * **Codici Errore**: 
     * 200: Success
