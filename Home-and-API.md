@@ -14,3 +14,10 @@
   * **Codici Errore**:
     * 200: Success
     * 506: Impossibile creare la connessione
+
+
+## FORMATO JSON
+* **CAMBIO STATUS**:
+      {
+          "StatusLampadina": "0"
+      }
