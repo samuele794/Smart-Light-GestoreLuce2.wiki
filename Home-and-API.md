@@ -2,13 +2,13 @@
 
 * **CAMBIO STATUS**
   * **URL**: N/A
-  * **INPUT**:  
-    - Metodo: `POST`
-    - Body: `JSON`, formato json: **CAMBIO STATUS**      
+  * **METODO**: `POST`
+  * **INPUT**: `JSON`, formato json: **CAMBIO STATUS**      
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
 
 * **OTTENIMENTO STATUS**
   * **URL**: N/A
+  * **METODO**: `GET`
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
 
 
