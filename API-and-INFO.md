@@ -17,5 +17,5 @@
 ## FORMATO JSON
 * **CAMBIO STATUS**:
       `{ "StatusLampadina": "0" }`
-* **MESSAGGIO STATUS**:
+* **MESSAGGIO ERRORE**:
       `{ "Error": "0" }`
