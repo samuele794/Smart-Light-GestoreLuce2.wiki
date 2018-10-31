@@ -1,5 +1,3 @@
-# Wiki Smart Light Gestore Luce gruppo 2!
-
 ## API
 
 * **CAMBIO STATUS**
