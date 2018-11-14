@@ -7,7 +7,7 @@
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
 
 * **OTTENIMENTO STATUS**
-  * **URL**: N/A
+  * **URL**: `/switch`
   * **METODO**: `GET`
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
 
