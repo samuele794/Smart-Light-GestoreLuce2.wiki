@@ -7,7 +7,7 @@
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
 
 * **OTTENIMENTO STATUS**
-  * **URL**: `/switch`
+  * **URL**: `/SmartLight/switch`
   * **METODO**: `GET`
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
 
