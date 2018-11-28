@@ -1,7 +1,7 @@
 ## API
 
 * **CAMBIO STATUS**
-  * **URL**: N/A
+  * **URL**: `/SmartLight/OutputState`
   * **METODO**: `POST`
   * **INPUT**: `JSON`, formato json: **CAMBIO STATUS**      
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
