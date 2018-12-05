@@ -2,7 +2,7 @@
 
 * **CAMBIO STATUS**
   * **URL**: `/SmartLight/OutputState`
-  * **METODO**: `POST`     
+  * **METODO**: `GET`     
   * **OUTPUT**: Status attuale lampadina, formato `JSON`
 
 * **OTTENIMENTO STATUS**
