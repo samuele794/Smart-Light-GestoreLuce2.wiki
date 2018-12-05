@@ -21,6 +21,6 @@
 ## FORMATO JSON
 * **CAMBIO STATUS**:
       Json sia per la richiesta sia d'output.
-      `{ "id":"1" , statusLampadina": "0" }`
+      `{ "id":"1" , status": "0" }`
 * **MESSAGGIO ERRORE**:
-      `{ "id":"1", "error": "Errore parlante" }`
+      `{ "id":"1", "message": "Errore parlante" }`
